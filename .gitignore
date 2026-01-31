@@ -1,0 +1,9 @@
+Backend
+voucher-backend/target/
+voucher-backend/.mvn/
+voucher-backend/mvnw
+voucher-backend/mvnw.cmd
+voucher-backend/.settings/
+voucher-backend/.classpath
+voucher-backend/.project
+voucher-backend/bin/
